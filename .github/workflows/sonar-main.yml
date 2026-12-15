@@ -17,9 +17,9 @@ jobs:
       github.repository == 'andregoepel/core' &&
       github.event.workflow_run.event == 'push' &&
       github.event.workflow_run.head_repository.full_name == github.repository
-    uses: andregoepel/workflows/.github/workflows/sonar-library.yml@752a04b788fd1cdb41e810ab62c184fe141d240a
+    uses: andregoepel/workflows/.github/workflows/sonar-library.yml@896603099b65d81e1ec0ed676c1f126cb8fad89b
     secrets:
       SONAR_SCAN_TOKEN: ${{ secrets.SONAR_SCAN_TOKEN }}
       SONAR_VERIFY_TOKEN: ${{ secrets.SONAR_VERIFY_TOKEN }}
     with:
-      tool-revision: 752a04b788fd1cdb41e810ab62c184fe141d240a
+      tool-revision: 896603099b65d81e1ec0ed676c1f126cb8fad89b
