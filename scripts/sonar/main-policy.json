@@ -6,7 +6,7 @@
   "sonarUrl": "https://sonar.andregoepel.dev/",
   "project": "core",
   "serverId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
-  "toolRevision": "752a04b788fd1cdb41e810ab62c184fe141d240a",
+  "toolRevision": "896603099b65d81e1ec0ed676c1f126cb8fad89b",
   "baselineAnalysisId": "e3555256-765a-4247-9489-9a22f02ff42b",
   "maximumRunAgeMinutes": 120,
   "evidenceLifetimeMinutes": 60,
@@ -210,7 +210,7 @@
     {
       "id": 320576462,
       "path": ".github/workflows/ci.yml",
-      "fileSha256": "06c70b90de788b22fe46a3d69651744ae285a47677320ec4cefd1c4192a12833",
+      "fileSha256": "1171dbf82191860a8abdd013a363316de0a24202243f60becd7787f79e43eee0",
       "sharedPath": "",
       "sharedSha": "",
       "jobs": {
