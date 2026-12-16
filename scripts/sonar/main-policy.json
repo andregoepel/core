@@ -6,7 +6,7 @@
   "sonarUrl": "https://sonar.andregoepel.dev/",
   "project": "core",
   "serverId": "AA2DD71C-AaFDycIuQLOXJXX6YWNZ",
-  "toolRevision": "896603099b65d81e1ec0ed676c1f126cb8fad89b",
+  "toolRevision": "2064e0678ec1a956cf52618797feb5ec1428d689",
   "baselineAnalysisId": "e3555256-765a-4247-9489-9a22f02ff42b",
   "maximumRunAgeMinutes": 120,
   "evidenceLifetimeMinutes": 60,
