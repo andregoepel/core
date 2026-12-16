@@ -24,7 +24,7 @@ Follow-up preparation for #29/#30 is documented in
 | Test project | `tests/AndreGoepel.Core.Tests/AndreGoepel.Core.Tests.csproj` |
 | Current tests | Eight; discovery must find at least eight and all discovered tests must pass |
 | Executed coverage anchor | `src/AndreGoepel.Core/Result.cs` |
-| SDK / scanner / coverage | 10.0.402 / 12.0.0 / 18.12.0 |
+| SDK / scanner / coverage | 11.0.101 / 12.0.0 / 18.12.0 |
 | Sonar Community Build | 26.10.0.133078 |
 | Central / local projects | `core` / `core-local` |
 | E2E / staging deployment | Not applicable: library without a host, database or browser |
@@ -36,13 +36,13 @@ choices without editing or sharing ownership of app-foundation's profiles.
 
 ## Local branch verification
 
-Use PowerShell 7 and SDK 10.0.402 on Windows or Linux. Start a separate local
+Use PowerShell 7 and SDK 11.0.101 on Windows or Linux. Start a separate local
 Sonar instance on loopback port 9000 at the reviewed version. Provision the
 private `core-local` project, dedicated `Core Library 1.0.0` gate and matching
 frozen profiles, with a project-analysis token and separate browse-only verifier.
 The central service/project must not be used for branch scans.
 
-The repository's `global.json` selects SDK 10.0.402 with roll-forward disabled
+The repository's `global.json` selects SDK 11.0.101 with roll-forward disabled
 and preserves Microsoft.Testing.Platform. This pin applies to commands run from
 the Core checkout, including the scanner's build/test commands. Install that
 exact SDK before running analysis; a newer SDK cannot replace it. Keep this pin,
