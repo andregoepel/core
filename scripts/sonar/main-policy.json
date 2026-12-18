@@ -88,13 +88,13 @@
     {
       "language": "ipynb",
       "name": "Core Library 1.0.0",
-      "activeRuleCount": 230,
+      "activeRuleCount": 229,
       "rulesUpdatedAt": "2026-10-22T22:34:18+08:00"
     },
     {
       "language": "java",
       "name": "Core Library 1.0.0",
-      "activeRuleCount": 274,
+      "activeRuleCount": 258,
       "rulesUpdatedAt": "2026-10-22T22:34:19+08:00"
     },
     {
@@ -136,26 +136,8 @@
     {
       "language": "py",
       "name": "Core Library 1.0.0",
-      "activeRuleCount": 232,
+      "activeRuleCount": 231,
       "rulesUpdatedAt": "2026-10-22T22:34:23+08:00"
-    },
-    {
-      "language": "ruby",
-      "name": "Core Library 1.0.0",
-      "activeRuleCount": 9,
-      "rulesUpdatedAt": "2026-10-22T22:34:24+08:00"
-    },
-    {
-      "language": "rust",
-      "name": "Core Library 1.0.0",
-      "activeRuleCount": 58,
-      "rulesUpdatedAt": "2026-10-22T22:34:25+08:00"
-    },
-    {
-      "language": "scala",
-      "name": "Core Library 1.0.0",
-      "activeRuleCount": 8,
-      "rulesUpdatedAt": "2026-10-22T22:34:25+08:00"
     },
     {
       "language": "secrets",
