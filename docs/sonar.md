@@ -25,7 +25,7 @@ Follow-up preparation for #29/#30 is documented in
 | Current tests | Eight; discovery must find at least eight and all discovered tests must pass |
 | Executed coverage anchor | `src/AndreGoepel.Core/Result.cs` |
 | SDK / scanner / coverage | 11.0.101 / 12.0.0 / 18.12.0 |
-| Sonar Community Build | 26.10.0.133078 |
+| Sonar Community Build | 26.12.0.136340 |
 | Central / local projects | `core` / `core-local` |
 | E2E / staging deployment | Not applicable: library without a host, database or browser |
 
