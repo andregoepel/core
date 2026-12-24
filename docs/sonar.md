@@ -98,7 +98,7 @@ before expiry, then repeat the permitted/denied access checks.
 
 The caller explicitly forwards only `SONAR_SCAN_TOKEN` and `SONAR_VERIFY_TOKEN`.
 Its shared workflow pin, `tool-revision` input and policy all select
-`2064e0678ec1a956cf52618797feb5ec1428d689` (reviewed workflows PR #59).
+`c1ed9bd4ed54e534f75d03715bc161ceca26c078` (reviewed workflows PR #74).
 The called job still uses the protected `sonar-main` environment. Unrelated
 caller secrets are no longer forwarded through `secrets: inherit`; keep the
 environment itself dedicated to these two Sonar credentials. The analysis job
