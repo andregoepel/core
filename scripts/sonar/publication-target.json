@@ -2,5 +2,5 @@
   "repository": "andregoepel/core",
   "readinessWorkflowId": 392994102,
   "packages": ["AndreGoepel.Core"],
-  "verifierRevision": "2064e0678ec1a956cf52618797feb5ec1428d689"
+  "verifierRevision": "c1ed9bd4ed54e534f75d03715bc161ceca26c078"
 }

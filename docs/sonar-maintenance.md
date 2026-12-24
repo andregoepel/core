@@ -13,9 +13,10 @@ deployment restrictions remain in place. Named forwarding does not restrict
 secrets stored directly on that environment; retain only its two Sonar entries.
 
 The workflow reference, `tool-revision` input and `main-policy.json` agree on
-shared commit `2064e0678ec1a956cf52618797feb5ec1428d689`. SDK, scanner, coverage,
+shared commit `c1ed9bd4ed54e534f75d03715bc161ceca26c078`. SDK, scanner, coverage,
 formatter, frozen profiles, gate conditions and accepted baseline are unchanged.
-The NuGet publication verifier revision and publishing workflows remain unchanged.
+The NuGet publication verifier uses the same commit; publishing workflows remain
+unchanged.
 Any later package preparation must obtain fresh evidence for its exact commit
 and current policy hash through the existing verifier.
 
